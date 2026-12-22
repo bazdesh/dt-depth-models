@@ -2,7 +2,7 @@
 
 depth models for darktable, packed as `.dtmodel` files - they work out whats near and whats far in a photo, so you can mask by distance.
 
-stock darktable has no depth mask (yet), so you need [danktable](https://github.com/bazdesh/danktable), for now the `depth-mask` branch.
+stock darktable has no depth mask (yet), so you need [danktable](https://github.com/bazdesh/danktable).
 
 - **depth anything v2 small** - 92 MB, does thin details well, struggles with glass
 
